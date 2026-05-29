@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EVA</title>
+
+<style>
+
+body{
+background:black;
+color:lime;
+font-family:monospace;
+padding:20px;
+}
+
+input{
+width:80%;
+padding:10px;
+background:#111;
+color:lime;
+border:1px solid lime;
+}
+
+button{
+padding:10px;
+background:lime;
+border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>EVA CLOUD</h1>
+
+<input id="cmd" placeholder="Type command">
+
+<button onclick="run()">ENTER</button>
+
+<div id="result"></div>
+
+<script>
+
+function run(){
+
+let cmd =
+document.getElementById("cmd").value;
+
+if(cmd=="eva"){
+document.getElementById("result").innerHTML =
+"Connected To EVA";
+}
+
+else if(cmd=="eva image"){
+document.getElementById("result").innerHTML =
+"Showing Images";
+}
+
+else if(cmd=="eva video"){
+document.getElementById("result").innerHTML =
+"Showing Videos";
+}
+
+}
+
+</script>
+
+</body>
+</html>
